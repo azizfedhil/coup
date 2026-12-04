@@ -1,0 +1,23 @@
+{
+  "_note": "Tunisian Arabic. 'fromOldApp' strings are copied from the legacy game. 'new' strings were written for the new UI and MUST be reviewed by a native Tunisian speaker. Role/action names and descriptions are in engine/data/content.tn.json.",
+  "fromOldApp": {
+    "deckTimer": "وقت الدور", "decisionTimer": "وقت القرار",
+    "callBluff": "تكذب!", "noObjection": "ما عنديش اعتراض",
+    "cardLostLine": "{name} خسر كارتة", "outOfGame": "خرج من الطرح!",
+    "timeoutLine": "الوقت وفى، تعدّى الدور", "continue": "كمّل",
+    "actionTitles": {"income": "شهرية +1", "foreignAid": "اعانة +2", "tax": "الشلغمي +3", "steal": "الرايس: اسرق", "assassinate": "اغتيال -3", "exchange": "السمسار: بدّل", "coup": "Coup -7"}
+  },
+  "new": {
+    "yourCards": "كوارطك", "hideHint": "ما تورّيهمش لحد", "pickAction": "اختار حركة",
+    "turnOf": "الدور متاع", "deck": "الدكّة", "bank": "البنك",
+    "playersLeft": "{n} لاعبين في الطرح", "forcedCoup": "Coup إجباري من {n} فلوس", "round": "الدور {n}",
+    "coins": "{n} فلوس", "activeTag": "دورو", "lostCardTag": "طاحت",
+    "eliminated": "خرجت من الطرح", "oneCardLeft": "كارتة وحدة بقات", "waiting": "يستنى",
+    "claimsLine": "{name} تقول عندي {role}",
+    "challengeHint": "كان طلعت صادقة، إنت تخسر كارتة. كان تكذب، هي تخسر",
+    "pickTarget": "اختيار الهدف", "pickCardToLose": "اختار كارتة تخسرها", "loseThis": "خسّر هاذي",
+    "exchangeKeepTwo": "اختار زوز كوارط تبقى معاك", "cancel": "إلغاء",
+    "winner": "{name} ربحت!", "lastStanding": "آخر وحدة بقات في الطرح", "newGame": "ڨيم جديدة", "toLobby": "للّوبي"
+  },
+  "openGenderIssue": "Many strings inflect for the player's gender (تقول/يقول, ربحت/ربح, خرجت/خرج). The mockup uses feminine for ليلى/سارة. Decide: store gender per player, or use neutral wording."
+}

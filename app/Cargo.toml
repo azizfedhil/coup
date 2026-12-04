@@ -1,0 +1,19 @@
+[package]
+name = "coup-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# GPUI is not on crates.io as a stable release. Run `cargo build` once, then COMMIT Cargo.lock to pin the Zed commit
+# (or add `rev = "<sha>"` here). API drifts between commits: see README "If it does not compile".
+gpui = { git = "https://github.com/zed-industries/zed", rev = "a36d485" }
+gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "a36d485" }
+anyhow = "1"
+unicode-bidi = "0.3"
+coup-core = { path = "../engine/crates/coup-core" }
+coup-net = { path = "../crates/coup-net" }
+coup-presenter = { path = "../crates/coup-presenter" }
+
+[[bin]]
+name = "coup"
+path = "src/main.rs"

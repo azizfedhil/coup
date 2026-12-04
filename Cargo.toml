@@ -1,0 +1,3 @@
+[workspace]
+members = ["engine/crates/coup-core", "crates/coup-net", "crates/coup-presenter", "app"]
+resolver = "2"

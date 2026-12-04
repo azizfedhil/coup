@@ -1,0 +1,227 @@
+{
+  "_comment": "Extracted from coup_logic.js. Language: Tunisian Arabic (tn). Paths are relative to the original assets/ folder. NOTE: action titles/texts hard-code the non-extended thresholds (assassinate 3, coup 7); substitute from Thresholds in extended mode. Asset paths are relative to word-impostor-main/assets/ in the original zip (note: *_horizontal.webp and action backgrounds live in assets/assets/images/). The Duke icon was an HTML <i> element in the original; replaced with an emoji here.",
+  "lang": "tn",
+  "roles": {
+    "duke": {
+      "name": "الشلغمي",
+      "icon": "👑",
+      "attack": "ياخو 3 فلوس من البنك.",
+      "defense": "يسكّر اعانة +2 متاع أي لاعب.",
+      "assets": {
+        "avatar": "coup/duke.png",
+        "portrait512": "coup/duke512.png",
+        "horizontal": "assets/images/duke_horizontal.webp",
+        "fullCard": "images/duke_full_card.webp"
+      }
+    },
+    "assassin": {
+      "name": "حفار القبور",
+      "icon": "🗡️",
+      "attack": "يدفع 3 فلوس ويخلي لاعب يختار كارتة يخسرها.",
+      "defense": "ما عندوش دفاع، أما claim متاعو ينجم يتكذّب.",
+      "assets": {
+        "avatar": "coup/assassin.png",
+        "portrait512": "coup/assassin512.png",
+        "horizontal": "assets/images/assassin_horizontal.webp",
+        "fullCard": "images/assassin_full_card.webp"
+      }
+    },
+    "contessa": {
+      "name": "البية",
+      "icon": "💃",
+      "attack": "ما عندهاش هجوم.",
+      "defense": "تمنع الاغتيال، أو تدفع 2 فرنك باش تحوّل الاغتيال لواحد آخر وتورّي كارتتك وتجبد وحدة جديدة.",
+      "assets": {
+        "avatar": "coup/contessa.png",
+        "portrait512": "coup/contessa512.png",
+        "horizontal": "assets/images/contessa_horizontal.webp",
+        "fullCard": "images/contessa_full_card.webp"
+      }
+    },
+    "ambassador": {
+      "name": "السمسار",
+      "icon": "🤝",
+      "attack": "يبدّل كوارطو الحيّة مع الدكّة، أو يعمل روحو بدّل.",
+      "defense": "يسكّر سرقة الرايس.",
+      "assets": {
+        "avatar": "coup/ambassador.png",
+        "portrait512": "coup/ambassador512.png",
+        "horizontal": "assets/images/ambassador_horizontal.webp",
+        "fullCard": "images/ambassador_full_card.webp"
+      }
+    },
+    "captain": {
+      "name": "الرايس",
+      "icon": "⚓",
+      "attack": "يسرق حتى زوز فلوس من لاعب آخر.",
+      "defense": "يسكّر سرقة الرايس.",
+      "assets": {
+        "avatar": "coup/captain.png",
+        "portrait512": "coup/captain512.png",
+        "horizontal": "assets/images/captain_horizontal.webp",
+        "fullCard": "images/captain_full_card.webp"
+      }
+    },
+    "bureaucrat": {
+      "name": "الشيخ",
+      "icon": "📋",
+      "attack": "يخذ 3 فلوس من البنك ويعطي 1 لأي لاعب تختاره (صافيك +2).",
+      "defense": "يسكّر اعانة +2 كيما الشلغمي.",
+      "assets": {
+        "avatar": "coup/bureaucrat.webp",
+        "portrait512": "coup/bureaucrat512.webp",
+        "horizontal": "assets/images/bureaucrat_horizontal.webp",
+        "fullCard": "images/bureaucrat_full_card.webp"
+      }
+    },
+    "speculator": {
+      "name": "الكُلّاب",
+      "icon": "🎲",
+      "attack": "يخذ من البنك نفس عدد فلوسو (حتى 5).",
+      "defense": "يسكّر اعانة +2 كيما الشلغمي.",
+      "assets": {
+        "avatar": "coup/speculator.webp",
+        "portrait512": "coup/speculator512.webp",
+        "horizontal": "assets/images/speculator_horizontal.webp",
+        "fullCard": "images/speculator_full_card.webp"
+      }
+    },
+    "inquisitor": {
+      "name": "البحّاث",
+      "icon": "🔍",
+      "attack": "يبدّل كارطة واحدة مع الدكة، أو يشوف كارطة لاعب آخر وينجم يجبره يبدّلها.",
+      "defense": "يسكّر سرقة الرايس.",
+      "assets": {
+        "avatar": "coup/inquisitor.webp",
+        "portrait512": "coup/inquisitor512.webp",
+        "horizontal": "assets/images/inquisitor_horizontal.webp",
+        "fullCard": "images/inquisitor_full_card.webp"
+      }
+    },
+    "jester": {
+      "name": "العمدة",
+      "icon": "🃏",
+      "attack": "يجيب كارطة من الدكة وكارطة عشوائية من لاعب آخر ويختار واحدة يبقى بيها.",
+      "defense": "يسكّر سرقة الرايس وفوضى العمدة.",
+      "assets": {
+        "avatar": "coup/jester.webp",
+        "portrait512": "coup/jester512.webp",
+        "horizontal": "assets/images/jester_horizontal.webp",
+        "fullCard": "images/jester_full_card.webp"
+      }
+    },
+    "socialist": {
+      "name": "المدير",
+      "icon": "✊",
+      "attack": "من كل لاعب يختار: يخذ فلوس أو يخذ كارطة (يبقى بكارطة واحدة بالأقصى).",
+      "defense": "يسكّر سرقة الرايس.",
+      "assets": {
+        "avatar": "coup/socialist.webp",
+        "portrait512": "coup/socialist512.webp",
+        "horizontal": "assets/images/socialist_horizontal.webp",
+        "fullCard": "images/socialist_full_card.webp"
+      }
+    },
+    "lawyer": {
+      "name": "الكبران",
+      "icon": "⚖️",
+      "attack": "يبعث فاتورة لاعب ويأخذ حتى زوز فلوس.",
+      "defense": "يسكّر سرقة الرايس. كان لاعب يخرج، ينجم يطالب بميراثه (ياخذ كل فلوسو ويخسر كارطة).",
+      "assets": {
+        "avatar": "coup/lawyer.webp",
+        "portrait512": "coup/lawyer512.webp",
+        "horizontal": "assets/images/lawyer_horizontal.webp",
+        "fullCard": "images/lawyer_full_card.webp"
+      }
+    },
+    "customsOfficer": {
+      "name": "سي فلان",
+      "icon": "🛃",
+      "attack": "يفرض ضريبة على دور واحد من الأدوار لدورة واحدة (+1). عند اغتيال/Coup/بية بلوك، ينجم يدعي ردّ فعل للتقبّض على +2/+3/+1.",
+      "defense": "يسكّر ضريبة سي فلان لاعب آخر.",
+      "assets": {
+        "avatar": "coup/customsOfficer.webp",
+        "portrait512": "coup/customsOfficer512.webp",
+        "horizontal": "assets/images/customsOfficer_horizontal.webp",
+        "fullCard": "images/customsOfficer_full_card.webp"
+      }
+    }
+  },
+  "actions": {
+    "income": {
+      "title": "شهرية +1",
+      "text": "تاخو 1 فلوس من البنك. ما تتسكرش وما حد ينجم يقولك تكذب.",
+      "background": "assets/images/plusone.webp"
+    },
+    "foreignAid": {
+      "title": "اعانة +2",
+      "text": "تاخو 2 فلوس من البنك. أي لاعب ينجم يسكّرها بكارطة الدكة الموجودة في الطرح. بعد البلوك أي لاعب ينجم يتهمه.",
+      "background": "assets/images/plustwo.webp"
+    },
+    "tax": {
+      "title": "الشلغمي +3",
+      "text": "تقول عندي الشلغمي وتاخو 3 فلوس من البنك. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/tax.webp"
+    },
+    "bureaucratTax": {
+      "title": "الشيخ: تعاون +2",
+      "text": "تقول عندي الشيخ وتاخو 3 فلوس من البنك وتعطي 1 لأي لاعب تختاره (صافيك +2، للهدف +1). أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/bureaucrattax.webp"
+    },
+    "speculatorGamble": {
+      "title": "الكلاب: قامبل",
+      "text": "تقول عندي الكلاب وتاخو فلوس تساوي فلوسك الحالية (أكثر 5). كان عندك صفر، ما تاخوش. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/speculatorgamble.webp"
+    },
+    "steal": {
+      "title": "الرايس: اسرق",
+      "text": "تقول عندي الرايس وتسرق حتى زوز فلوس من لاعب. الهدف ينجم يسكّر بالرايس أو الكارطة الموجودة من عيلة السمسار. أي لاعب ينجم يقول تكذب.",
+      "background": "assets/images/steal.webp"
+    },
+    "invoice": {
+      "title": "الكبران: فاتورة",
+      "text": "تقول عندي الكبران وتبعث فاتورة لاعب وتاخو حتى زوز فلوس. الهدف ينجم يسكّر بأي كارطة من عيلة السمسار. أي لاعب ينجم يقول تكذب.",
+      "background": "assets/images/invoice.webp"
+    },
+    "taxAssignment": {
+      "title": "سي فلان: ضريبة",
+      "text": "تقول عندي سي فلان وتختار دور واحد من الأدوار الموجودة في اللعبة. أي لاعب يدعي هذا الدور هذا الدور خلال هذا الدور يدفع لك +1 فلوس. الضريبة تدوم دورة واحدة فقط. عند الاغتيال، Coup، أو بلوك البية، اللاعبون ينجموا يدعوا سي فلان بشكل ردّ فعل ويتقبضو +1 أو +2 أو +3. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/taxAssignment.webp"
+    },
+    "assassinate": {
+      "title": "اغتيال -3",
+      "text": "تدفع 3 فلوس وتقول عندي حفار القبور باش تطيّح كارتة من لاعب. الهدف ينجم يسكّر بالبية ولا يحوّل الاغتيال، وأي لاعب ينجم يقول تكذب.",
+      "background": "assets/images/assassinate.webp"
+    },
+    "exchange": {
+      "title": "السمسار: بدّل",
+      "text": "تقول عندي السمسار وتبدّل كوارطك الحيين مع الدكّة. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/exchange.webp"
+    },
+    "inquireExchange": {
+      "title": "البحاث: بدّل كارطة",
+      "text": "تقول عندي البحاث وتجيب كارطة واحدة من الدكة وتختار شنوة تبقى معاك. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/inquireExchange.webp"
+    },
+    "inquireInspect": {
+      "title": "البحاث: فحص",
+      "text": "تقول عندي البحاث وتشوف كارطة لاعب آخر. إما تخلّيه يبدّلها بكارطة عشوائية من الدكة، أو ما تعمل شي. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/inquireInspect.webp"
+    },
+    "jesterDisorder": {
+      "title": "العمدة: فوضى",
+      "text": "تقول عندي العمدة، تجيب كارطة من الدكة وتاخو عشوائي كارطة من لاعب. من الاثنتين اختار واحدة تبقى معاك وبدّلها مع كارطة من كوارطك. أي لاعب ينجم يقولك تكذب.",
+      "background": "assets/images/jesterDisorder.webp"
+    },
+    "socialistShare": {
+      "title": "المدير: وزّع",
+      "text": "تقول عندي المدير. كل لاعب يختار: يعطيك فلوس أو كارطة. الكوارط المجموعة + كوارطك تدخلو في حوض مشترك. تختار منو واحدين تبقى معاك، والباقي يرجعو عشوائياً لأصحابهم. الفلوس ما ترجعوش.",
+      "background": "assets/images/socialistshare.webp"
+    },
+    "coup": {
+      "title": "Coup -7",
+      "text": "تدفع 7 فلوس وتطيّح كارتة من لاعب. ما تتسكرش وما فيهاش تكذيب.",
+      "background": "assets/images/coup.webp"
+    }
+  }
+}

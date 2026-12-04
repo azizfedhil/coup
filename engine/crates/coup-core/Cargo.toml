@@ -1,0 +1,13 @@
+[package]
+name = "coup-core"
+version = "0.1.0"
+edition = "2021"
+description = "Platform-independent, server-authoritative rules engine for Coup (Tunisian variant with expansion roles)."
+license = "MIT OR Apache-2.0"
+
+[features]
+default = ["serde"]
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { version = "1.0.185", features = ["derive"], optional = true }
